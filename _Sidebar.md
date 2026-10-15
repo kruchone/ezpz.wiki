@@ -24,4 +24,5 @@
 - [Networking & Firewall](Networking-and-Firewall)
 - [Files & Folders](Files-and-Folders)
 - [Troubleshooting](Troubleshooting)
+- [How It Works](How-It-Works)
 - [Building from Source](Building-from-Source)

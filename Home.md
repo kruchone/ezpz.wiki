@@ -31,4 +31,5 @@ This wiki explains what each part of ezpz does and what its settings mean. The [
 - **[Networking & Firewall](Networking-and-Firewall)**: ports, routers, and letting friends in.
 - **[Files & Folders](Files-and-Folders)**: where everything is stored.
 - **[Troubleshooting](Troubleshooting)**: what to check when something goes wrong, and how to report a bug.
+- **[How It Works](How-It-Works)**: technical notes on how ezpz runs and reads the server.
 - **[Building from Source](Building-from-Source)**: compile ezpz yourself; develop builds and branches.
