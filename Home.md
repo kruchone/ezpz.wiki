@@ -19,6 +19,7 @@ This wiki explains what each part of ezpz does and what its settings mean. The [
 | [Console](Console) | The live server console, crash and scheduled restarts |
 | [Logs](Logs) | Searchable history of chat, admin actions, PvP, joins and more |
 | [Players & Admin](Players-and-Admin) | Everyone who has joined, roles, moderation, admin powers, tickets, bans, character sheets |
+| [Map](Map) | The world map, with online players live and everyone else at their last saved position |
 | [World & Weather](World-and-Weather) | Weather control, world events, the emergency radio frequency |
 | [Discord](Discord) | Chat bridge, notifications, Discord commands and whitelist requests |
 | [Backups](Backups) | Who makes backups, how often, and restoring them |

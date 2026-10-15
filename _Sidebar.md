@@ -13,6 +13,7 @@
 - [Console](Console)
 - [Logs](Logs)
 - [Players & Admin](Players-and-Admin)
+- [Map](Map)
 - [World & Weather](World-and-Weather)
 - [Discord](Discord)
 - [Backups](Backups)
