@@ -4,7 +4,7 @@ ezpz can keep several servers, for example a long-running world and a test serve
 
 Click the server name at the top left. The menu lists your servers, marks the current one, and has **Add server…** and **Remove "<name>" from this list…**.
 
-Switching reloads every page for the chosen server. If the current server is running, ezpz offers to stop it first (saving the world). Unsaved edits on any page are offered for saving before you switch.
+A new server opens the [setup wizard](Setup#the-setup-wizard). Switching reloads every page for the chosen server. If the current server is running, ezpz offers to stop it first (saving the world). Unsaved edits on any page are offered for saving before you switch.
 
 ## What each server has
 

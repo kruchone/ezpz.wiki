@@ -1,5 +1,23 @@
 Setup gets a server installed and reachable. Work through it from top to bottom; each step in the checklist turns green when it's done, and the **Next** line shows what's left.
 
+The last step, **Start the server for the first time**, turns green the first time the server starts for real and stays green; the checklist then says **Setup complete**. (Generating the default config starts the server briefly too, but that doesn't count.)
+
+## The setup wizard
+
+A brand-new server (the first one, or one added from the server menu) opens the **setup wizard**: the same steps, one at a time, each showing only what that step needs.
+
+| Step | You do |
+|---|---|
+| **1. Name your server** | Choose the server ID and admin password; change the folders if you want. |
+| **2. Install the server** | Pick the Steam branch and click **Install the server**. Progress shows below. |
+| **3. Create its config** | Click **Create the config**. The server starts once and stops. |
+| **4. Open the firewall** | Click **Set up the firewall** and allow the Windows prompt, or **Skip this step**. |
+| **5. Make it yours** (optional) | The server name players see, join password, max players, open or whitelist-only, PvP. |
+| **6. Let friends in from outside** (optional) | Your PC's address and the ports to forward on your router. |
+| **7. Start it** | Click **Start the server**. When it's up, click **Finish**. |
+
+**Next** waits until a required step is done. **Skip to the full app** closes the wizard at any point; everything it does is also on this page.
+
 ## Folders, server name & admin
 
 | Setting | What it means |

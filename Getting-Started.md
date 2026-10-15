@@ -20,7 +20,7 @@ Players need Project Zomboid on Steam, on the same version as the server.
 
 Windows SmartScreen may warn that the app is unrecognised, because it isn't code-signed. Click **More info → Run anyway**, or [build it yourself](Building-from-Source).
 
-ezpz opens with a splash screen while it loads, then shows the [Home](Home-Page) page.
+ezpz opens with a splash screen while it loads, then the **setup wizard**, which walks you through steps 2 to 5 below one screen at a time. Follow it, or click **Skip to the full app** and use the pages directly as described here.
 
 ## 2. Work through Setup
 
