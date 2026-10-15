@@ -22,6 +22,8 @@ ezpz measures what the world actually needs, from Java's own memory log, not fro
 
 Until the server has run for a minute or two, the verdict says it's collecting data. A server ezpz didn't start shows **Restart to turn on memory monitoring**.
 
+**Memory: start / max (GB)** set how much memory Java gives the server; click **Save memory settings**, and they apply at the next start (ezpz offers to restart). They are the same settings as on [Setup](Setup).
+
 The chart shows memory in use after each Java cleanup against your maximum. Pauses during the first few minutes, while the world loads, are normal and reported separately.
 
 ## Live server

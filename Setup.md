@@ -8,7 +8,7 @@ A brand-new server (the first one, or one added from the server menu) opens the 
 
 | Step | You do |
 |---|---|
-| **1. Name your server** | Choose the server ID and admin password; change the folders if you want. |
+| **1. Name your server** | Choose the server ID, admin password and server memory (pre-filled with a size that suits this PC); change the folders if you want. |
 | **2. Install the server** | Pick the Steam branch and click **Install the server**. Progress shows below. |
 | **3. Create its config** | Click **Create the config**. The server starts once and stops. |
 | **4. Open the firewall** | Click **Set up the firewall** and allow the Windows prompt, or **Skip this step**. |
@@ -29,7 +29,7 @@ A brand-new server (the first one, or one added from the server menu) opens the 
 | **Server name (ID)** | The internal ID that names this server's files: letters, numbers, `-` and `_`. Not what players see; that's on [Settings](Settings). See [Concepts](Concepts). |
 | **Admin password** | Password for the built-in `admin` account. Log in as `admin` in game to get admin powers. Stored encrypted on this PC. |
 | **Steam branch** | `public` is the current stable Build 42 (recommended). `unstable` gets test builds. Players must be on the same branch. |
-| **Memory: start / max (GB)** | How much memory the server starts with and may grow to. 8 GB max suits a few friends; 10 GB or more for big or modded worlds. Leave several GB for Windows. [Performance](Performance) tells you whether the max is right. |
+| **Memory: start / max (GB)** | How much memory the server starts with and may grow to. 8 GB max suits a few friends; 10 GB or more for big or modded worlds. Leave several GB for Windows. [Performance](Performance) tells you whether the max is right, and has the same two settings. |
 
 Click **Save** after changing anything here. If you already have SteamCMD or a server installed elsewhere, point the folders at them and ezpz uses them as they are.
 
