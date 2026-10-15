@@ -1,0 +1,1 @@
+ezpz is an unofficial community tool, not affiliated with or endorsed by The Indie Stone. · [Report a problem](https://github.com/kruchone/ezpz/issues) · [Latest release](https://github.com/kruchone/ezpz/releases/latest)
