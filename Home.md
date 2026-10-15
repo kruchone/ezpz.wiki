@@ -9,21 +9,24 @@ This wiki explains what each part of ezpz does and what its settings mean. The [
 
 ## The pages in ezpz
 
-| Page | What it's for |
-|---|---|
-| [Home](Home-Page) | Status at a glance, quick actions, server updates, memory health, who's online and how they're doing |
-| [Setup](Setup) | Folders, install and update the server, first start, firewall |
-| [Configure](Configure) | Server settings: name, password, players, PvP, ports, and every other `.ini` setting |
-| [Sandbox](Sandbox) | World rules: zombies, loot, time, XP |
-| [Mods](Mods) | Add Workshop mods, choose what loads and in what order, react to mod updates |
-| [Console](Console) | The live server console, crash and scheduled restarts |
-| [Logs](Logs) | Searchable history of chat, admin actions, PvP, joins and more |
-| [Players & Admin](Players-and-Admin) | Everyone who has joined, roles, moderation, admin powers, tickets, bans, character sheets |
-| [Map](Map) | The world map, with online players live and everyone else at their last saved position |
-| [World & Weather](World-and-Weather) | Weather control, world events, the emergency radio frequency |
-| [Discord](Discord) | Chat bridge, notifications, Discord commands and whitelist requests |
-| [Backups](Backups) | Who makes backups, how often, and restoring them |
-| [Reset](Reset) | Wipe the world, accounts or everything, safely, now or on a schedule |
+The menu groups pages by job.
+
+| | Page | What it's for |
+|---|---|---|
+| | [Home](Home-Page) | Is the server OK, what needs attention, and who's on |
+| **Live** | [Players](Players) | Everyone who has joined, roles, moderation, admin powers, tickets, bans, character sheets |
+| | [Map](Map) | The world map, with online players live and everyone else at their last saved position |
+| | [Console](Console) | The live server console, crash and scheduled restarts |
+| | [Logs](Logs) | Searchable history of chat, admin actions, PvP, joins and more |
+| | [Performance](Performance) | Server version and updates, memory health, live numbers, problems |
+| **World** | [Events & weather](Events-and-Weather) | Weather control, world events, the emergency radio frequency |
+| | [World rules](World-Rules) | Zombies, loot, time, XP: the game's sandbox settings |
+| **Server** | [Settings](Settings) | Name, password, players, PvP, ports, and every other server setting |
+| | [Mods](Mods) | Add Workshop mods, choose what loads and in what order, react to mod updates |
+| | [Discord](Discord) | Chat bridge, notifications, Discord commands and whitelist requests |
+| | [Backups](Backups) | Who makes backups, how often, and restoring them |
+| | [Reset & wipes](Reset-and-Wipes) | Wipe the world, accounts or everything, safely, now or on a schedule |
+| | [Setup](Setup) | Folders, install and update the server, first start, firewall |
 
 ## Topics
 

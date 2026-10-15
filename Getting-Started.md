@@ -33,8 +33,8 @@ Open **Setup**. Its checklist turns green as you complete each step; the **Next*
 
 ## 3. Choose your settings
 
-- **[Configure](Configure)**: the name players see, a join password, max players, PvP, and whether the server is open to anyone or whitelist-only.
-- **[Sandbox](Sandbox)**: zombie population, loot, day length and other world rules. Set these before the world is created; some only affect areas nobody has visited yet.
+- **[Settings](Settings)**: the name players see, a join password, max players, PvP, and whether the server is open to anyone or whitelist-only.
+- **[World rules](World-Rules)**: zombie population, loot, day length and other world rules. Set these before the world is created; some only affect areas nobody has visited yet.
 - **[Mods](Mods)**: optional. Paste Workshop links and tick the mods to load.
 
 ## 4. Start the server

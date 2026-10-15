@@ -9,7 +9,7 @@ Players connect to the server over UDP. This page covers the ports, the Windows 
 | **27015** (`RCONPort`) | TCP | ezpz controlling a server it didn't start | No |
 | Metrics port (random) | TCP | ezpz reading live stats | No |
 
-The game ports can be changed on [Configure](Configure); forward whatever you set.
+The game ports can be changed on [Settings](Settings); forward whatever you set.
 
 ## Windows Firewall
 
@@ -35,5 +35,5 @@ Give the server PC a fixed local IP (a DHCP reservation in the router), or the f
 
 If it still doesn't work:
 - Check that the server is **Running** on Home.
-- Check that the forwarded ports match the ones on Configure.
+- Check that the forwarded ports match the ones on Settings.
 - Check whether your internet provider uses CGNAT, which makes incoming connections impossible without help from the provider.

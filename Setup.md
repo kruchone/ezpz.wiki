@@ -8,10 +8,10 @@ Setup gets a server installed and reachable. Work through it from top to bottom;
 | **SteamCMD folder** | Where Valve's SteamCMD downloader lives. ezpz downloads it here the first time you install. Default `C:\PZServer\steamcmd`. |
 | **Server data folder** | World saves, config files, the account database and logs. Default `C:\PZServer\data`. Kept apart from your game's own `Zomboid` folder. |
 | **Backups folder** | Where ezpz's backups go. Default `C:\PZServer\backups`. |
-| **Server name (ID)** | The internal ID that names this server's files: letters, numbers, `-` and `_`. Not what players see; that's on [Configure](Configure). See [Concepts](Concepts). |
+| **Server name (ID)** | The internal ID that names this server's files: letters, numbers, `-` and `_`. Not what players see; that's on [Settings](Settings). See [Concepts](Concepts). |
 | **Admin password** | Password for the built-in `admin` account. Log in as `admin` in game to get admin powers. Stored encrypted on this PC. |
 | **Steam branch** | `public` is the current stable Build 42 (recommended). `unstable` gets test builds. Players must be on the same branch. |
-| **Memory: start / max (GB)** | How much memory the server starts with and may grow to. 8 GB max suits a few friends; 10 GB or more for big or modded worlds. Leave several GB for Windows. [Home](Home-Page) tells you whether the max is right. |
+| **Memory: start / max (GB)** | How much memory the server starts with and may grow to. 8 GB max suits a few friends; 10 GB or more for big or modded worlds. Leave several GB for Windows. [Performance](Performance) tells you whether the max is right. |
 
 Click **Save** after changing anything here. If you already have SteamCMD or a server installed elsewhere, point the folders at them and ezpz uses them as they are.
 

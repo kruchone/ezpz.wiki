@@ -1,4 +1,4 @@
-Players & Admin lists everyone with an account or who has ever joined, and holds every per-player admin action.
+Players lists everyone with an account or who has ever joined, and holds every per-player admin action.
 
 ## The player list
 

@@ -1,6 +1,6 @@
 A backup is a `.zip` of one server's world, its account database and its config. Backups protect against griefing, corruption, bad mods and mistakes.
 
-Whatever you choose here, ezpz always makes a safety backup before a [Reset](Reset) or a restore.
+Whatever you choose here, ezpz always makes a safety backup before a [Reset & wipes](Reset-and-Wipes) or a restore.
 
 ## Who makes backups
 

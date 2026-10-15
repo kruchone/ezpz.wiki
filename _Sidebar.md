@@ -4,20 +4,26 @@
 - [Getting Started](Getting-Started)
 - [Concepts](Concepts)
 
-**Pages**
-- [Home](Home-Page)
-- [Setup](Setup)
-- [Configure](Configure)
-- [Sandbox](Sandbox)
-- [Mods](Mods)
+**[Home](Home-Page)**
+
+**Live**
+- [Players](Players)
+- [Map](Map)
 - [Console](Console)
 - [Logs](Logs)
-- [Players & Admin](Players-and-Admin)
-- [Map](Map)
-- [World & Weather](World-and-Weather)
+- [Performance](Performance)
+
+**World**
+- [Events & weather](Events-and-Weather)
+- [World rules](World-Rules)
+
+**Server**
+- [Settings](Settings)
+- [Mods](Mods)
 - [Discord](Discord)
 - [Backups](Backups)
-- [Reset](Reset)
+- [Reset & wipes](Reset-and-Wipes)
+- [Setup](Setup)
 
 **Topics**
 - [Several Servers](Several-Servers)

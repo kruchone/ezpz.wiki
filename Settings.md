@@ -1,4 +1,4 @@
-Configure edits the server's settings file, `<data folder>\Server\<id>.ini`. The common settings have plain fields; every other setting is in a searchable list below them.
+Settings edits the server's settings file, `<data folder>\Server\<id>.ini`. The common settings have plain fields; every other setting is in a searchable list below them.
 
 Settings apply when the server starts. To push saved settings to a running server without restarting, click **Apply live (reloadoptions)**. Some settings still need a restart. Leaving the page with unsaved changes asks whether to save them.
 
@@ -29,7 +29,7 @@ On an **open** server, anyone can join by choosing a username and password; the 
 
 | Button | What it does |
 |---|---|
-| **Sandbox (world rules)** | Opens [Sandbox](Sandbox). |
+| **World rules** | Opens [World rules](World-Rules). |
 | **Edit spawn regions** | Opens the spawn regions file in Notepad. |
 | **Edit .ini in Notepad** | Opens the whole settings file. |
 | **Import .ini / .lua file…** | Imports settings or sandbox rules made with the game's own **Host** menu, so you can design a game in the game and copy it here. |

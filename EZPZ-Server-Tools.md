@@ -6,7 +6,7 @@ The mod reports; it doesn't change anything in the game. It adds no items, recip
 
 ## What it shows
 
-On [Home](Home-Page) (**Players right now**), on each player's character sheet ([Players & Admin](Players-and-Admin)), and as live dots on the [Map](Map):
+On [Home](Home-Page) (**Players right now**), on each player's character sheet ([Players](Players)), and as live dots on the [Map](Map):
 
 | | |
 |---|---|

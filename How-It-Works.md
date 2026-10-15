@@ -11,15 +11,15 @@ Because ezpz owns the process's console, it sends commands through standard inpu
 
 ## A server ezpz didn't start
 
-If ezpz finds a server already running, it follows `server-console.txt` for output and sends commands over RCON. Saving on [Configure](Configure) sets an RCON password if none exists.
+If ezpz finds a server already running, it follows `server-console.txt` for output and sends commands over RCON. Saving on [Settings](Settings) sets an RCON password if none exists.
 
 ## Memory health
 
-The figures, chart and verdict on [Home](Home-Page) come from the Java memory log. Pauses where the game waited for memory ("allocation stalls") are the clearest sign the max is too small. Java logs one line per waiting thread, so simultaneous lines count as one pause. Pauses in the first 3 minutes (world loading) are reported separately as normal.
+The figures, chart and verdict on [Performance](Performance) come from the Java memory log. Pauses where the game waited for memory ("allocation stalls") are the clearest sign the max is too small. Java logs one line per waiting thread, so simultaneous lines count as one pause. Pauses in the first 3 minutes (world loading) are reported separately as normal.
 
 ## Live numbers
 
-Home's live tiles come from the game's built-in Prometheus metrics server, read every 5 seconds while Home is open. Unlike console commands, this leaves nothing in the server's logs. For a server started without it, ezpz falls back to the `stats` console command once a minute. Per-player network traffic on the character sheet comes from the same metrics (`packet_*_bytes` with a `client` label).
+The live numbers on Home and Performance come from the game's built-in Prometheus metrics server, read every 5 seconds while either page is open. Unlike console commands, this leaves nothing in the server's logs. For a server started without it, ezpz falls back to the `stats` console command once a minute. Per-player network traffic on the character sheet comes from the same metrics (`packet_*_bytes` with a `client` label).
 
 ## Players
 

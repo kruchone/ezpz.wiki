@@ -24,7 +24,7 @@ Admin actions the game marks as important, such as spawning hordes, are shown in
 | **Time range** | Last hour, today, last 3 days, last 7 days, or everything. |
 | **Refresh** | Re-reads the logs. They also refresh every 10 seconds while the page is open. |
 
-Selecting a line shows the original log line and its file. **View logs** on [Players & Admin](Players-and-Admin) opens this page filtered to one player.
+Selecting a line shows the original log line and its file. **View logs** on [Players](Players) opens this page filtered to one player.
 
 ## Right-click menu
 

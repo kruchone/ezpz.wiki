@@ -1,4 +1,4 @@
-Sandbox edits the world rules in `<data folder>\Server\<id>_SandboxVars.lua`: zombie population and behaviour, loot, time and day length, XP, vehicles, farming and the rest of the game's sandbox options.
+World rules edits the game's sandbox settings in `<data folder>\Server\<id>_SandboxVars.lua`: zombie population and behaviour, loot, time and day length, XP, vehicles, farming and the rest of the game's sandbox options.
 
 ## Using it
 
@@ -11,7 +11,7 @@ Click **Save** to write the file, or **Discard changes** to drop your edits. The
 
 ## When changes apply
 
-Changes apply when the server restarts. Some only affect parts of the map nobody has visited yet: loot, for example, is decided when an area is first loaded. Set the world rules before players spread out, or [Reset](Reset) to a new world.
+Changes apply when the server restarts. Some only affect parts of the map nobody has visited yet: loot, for example, is decided when an area is first loaded. Set the world rules before players spread out, or [Reset & wipes](Reset-and-Wipes) to a new world.
 
 ## Safety
 

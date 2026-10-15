@@ -18,4 +18,4 @@ ezpz runs one server at a time and won't start one while any other Project Zombo
 
 ## Removing a server
 
-**Remove "<name>" from this list…** removes only ezpz's settings for it. Its world, config, backups and install stay on disk, so you can add it back later with the same folders. Use [Reset](Reset) first if you also want its files gone.
+**Remove "<name>" from this list…** removes only ezpz's settings for it. Its world, config, backups and install stay on disk, so you can add it back later with the same folders. Use [Reset & wipes](Reset-and-Wipes) first if you also want its files gone.

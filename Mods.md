@@ -44,7 +44,7 @@ When a mod author updates a mod, players' games download the new version and can
 
 | Choice | What happens |
 |---|---|
-| **Just tell me** | Shows the update here and on [Home](Home-Page), and posts to [Discord](Discord) if enabled. |
+| **Just tell me** | Shows the update here and under **Needs attention** on [Home](Home-Page), and posts to [Discord](Discord) if enabled. |
 | **Restart after a 5-minute warning** | Warns players in game, then restarts to install the update. |
 | **Restart when nobody is online** | Waits until the server is empty, then restarts. |
 

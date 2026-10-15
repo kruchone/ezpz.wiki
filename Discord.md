@@ -63,7 +63,7 @@ To get one: in Discord, open the channel's **Edit Channel → Integrations → W
 | **Players joining and leaving** | Each join and leave, with the player count. |
 | **Memory problems** | When the server keeps waiting for memory. |
 | **New tickets** | When a player files a help ticket in game. |
-| **Scheduled wipes** | 3 days, 1 day and 1 hour before a [scheduled wipe](Reset#scheduled-wipes), when it starts, when the fresh world is up, and if it's cancelled. |
+| **Scheduled wipes** | 3 days, 1 day and 1 hour before a [scheduled wipe](Reset-and-Wipes#scheduled-wipes), when it starts, when the fresh world is up, and if it's cancelled. |
 | **Player deaths** | When a character dies, with how long they survived. |
 | **Survival milestones** | When a character reaches 7, 14, 30, 60, 100, 180 or 365 days. |
 | **Live status message** | One message that edits itself; see below. |
@@ -112,9 +112,9 @@ If the commands don't appear in Discord, click **Invite bot** again; older invit
 
 ### Whitelist requests
 
-On a whitelist-only server (**Anyone can join** off on [Configure](Configure)), players use `/whitelist <username>` to ask for an account. Usernames are 2–32 letters, numbers, dots, dashes and underscores.
+On a whitelist-only server (**Anyone can join** off on [Settings](Settings)), players use `/whitelist <username>` to ask for an account. Usernames are 2–32 letters, numbers, dots, dashes and underscores.
 
-1. The request is posted to the requests channel with **Approve** and **Deny** buttons. A **Whitelist requests** button also appears on [Players & Admin](Players-and-Admin).
+1. The request is posted to the requests channel with **Approve** and **Deny** buttons. A **Whitelist requests** button also appears on [Players](Players).
 2. An admin approves or denies it, in Discord or in ezpz. Approving needs the server running.
 3. On approval, ezpz creates the account with a random password, and the bot sends the username and password to the player in a private message.
 

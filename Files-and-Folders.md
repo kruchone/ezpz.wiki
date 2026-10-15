@@ -15,8 +15,8 @@ The server is started with `-cachedir=<data folder>`, so it writes here instead 
 
 | Path | What it is |
 |---|---|
-| `Server\friends.ini` | Server settings ([Configure](Configure)) |
-| `Server\friends_SandboxVars.lua` | World rules ([Sandbox](Sandbox)) |
+| `Server\friends.ini` | Server settings ([Settings](Settings)) |
+| `Server\friends_SandboxVars.lua` | World rules ([World rules](World-Rules)) |
 | `Server\friends_spawnregions.lua` | Spawn regions |
 | `Saves\Multiplayer\friends\` | The world save, including `players.db` (characters) and `vehicles.db` |
 | `db\friends.db` | Accounts, roles, bans and help tickets |
@@ -25,7 +25,7 @@ The server is started with `-cachedir=<data folder>`, so it writes here instead 
 | `backups\` | Project Zomboid's own backups |
 | `mods\` | Local mods ([Mods](Mods#local-mods)) |
 | `Lua\ezpz_players.json` | Written by [EZPZ Server Tools](EZPZ-Server-Tools) |
-| `ezpz\gc.log` | Java memory log, for Home's memory health |
+| `ezpz\gc.log` | Java memory log, for the memory health on [Performance](Performance) |
 
 ## ezpz's own files
 
@@ -40,4 +40,4 @@ All in `%APPDATA%\ezpz\`:
 
 ## Not touched
 
-ezpz never reads or changes your own game's `%USERPROFILE%\Zomboid` folder, so single-player saves are safe from every ezpz action, including [Reset](Reset).
+ezpz never reads or changes your own game's `%USERPROFILE%\Zomboid` folder, so single-player saves are safe from every ezpz action, including [Reset & wipes](Reset-and-Wipes).

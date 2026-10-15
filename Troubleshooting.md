@@ -34,10 +34,10 @@ The mod is local (in the server's `mods` folder) and they don't have it. Players
 Their game downloaded the new version, but the server is still running the old one. Restart the server, or set [Mods](Mods#mod-updates) to restart on its own.
 
 **Lag or rubber-banding.**
-Check the memory verdict on [Home](Home-Page). **Too small** means raise **Memory: max** on [Setup](Setup).
+Check the memory verdict on [Performance](Performance). **Too small** means raise **Memory: max** on [Setup](Setup).
 
 **The Discord bot or commands don't work.**
 Click **Check setup** on [Discord](Discord), and **Invite bot** again if commands are missing. The bot's status line on the Discord page shows whether ezpz's bot is connected.
 
 **Something looks wrong after a change.**
-Restore a backup from [Backups](Backups). Sandbox saves also keep a `.bak` copy of the previous file.
+Restore a backup from [Backups](Backups). World rules saves also keep a `.bak` copy of the previous file.
