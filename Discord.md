@@ -63,6 +63,7 @@ To get one: in Discord, open the channel's **Edit Channel → Integrations → W
 | **Players joining and leaving** | Each join and leave, with the player count. |
 | **Memory problems** | When the server keeps waiting for memory. |
 | **New tickets** | When a player files a help ticket in game. |
+| **Scheduled wipes** | 3 days, 1 day and 1 hour before a [scheduled wipe](Reset#scheduled-wipes), when it starts, when the fresh world is up, and if it's cancelled. |
 | **Player deaths** | When a character dies, with how long they survived. |
 | **Survival milestones** | When a character reaches 7, 14, 30, 60, 100, 180 or 365 days. |
 | **Live status message** | One message that edits itself; see below. |

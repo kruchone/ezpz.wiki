@@ -2,7 +2,36 @@ Reset wipes the server back to a fresh state: a new map, new characters, or a cl
 
 Only files that belong to this server ID inside the data folder are ever touched. The server install, mods, your backups and your own single-player saves are never deleted.
 
-## 1. What kind of reset?
+## Scheduled wipes
+
+Wipe the server automatically, for example a fresh world on the first of every month.
+
+| Setting | What it does |
+|---|---|
+| **Wipe this server on a schedule** | Turns scheduled wipes on. |
+| **Repeat** | **Every month** on a day (1–28, so every month has it), or **every few weeks** (1–12) on a weekday. Weeks are counted from the last wipe. |
+| **At** | The time of day, 24-hour, on this PC. |
+| **Wipe** | **New world**, **Fresh map, keep characters** or **New world + wipe accounts** (see the presets below). Factory reset isn't offered, because it would also wipe the server's settings. |
+| **Start the server after the wipe** | Starts the fresh world straight away. Otherwise the server stays stopped until someone starts it. |
+
+Click **Save schedule**. The line below shows when the next wipe is, and when the last one ran.
+
+### What happens
+
+1. **Warnings.** Players in game are warned 24 hours, 1 hour, 15, 5 and 1 minute before. With the **Scheduled wipes** notification on, [Discord](Discord) is told 3 days, 1 day and 1 hour before.
+2. **At the scheduled time,** ezpz tells players, stops the server (saving the world) and makes a backup.
+3. **If the backup fails,** the wipe is cancelled, nothing is deleted, the server is started again if it was running, and the failure is logged and posted to Discord. That date is skipped; the schedule carries on from the next one.
+4. **ezpz deletes what the preset says,** then starts the server if you chose that. Discord gets a "fresh world is up" message once it's running.
+
+The next wipe also shows in Discord's `/status` and live status message.
+
+A wipe only runs while ezpz is open. If ezpz was closed at the scheduled time, that wipe is skipped rather than run as a surprise later; the schedule carries on from the next date.
+
+To undo a wipe, restore its pre-reset backup from [Backups](Backups).
+
+## Reset now
+
+### 1. What kind of reset?
 
 | Preset | Deletes | Keeps |
 |---|---|---|
@@ -11,7 +40,7 @@ Only files that belong to this server ID inside the data folder are ever touched
 | **New world + wipe accounts** | The world and the account database | Settings and mods. The `admin` account is recreated from your admin password on the next start. |
 | **Factory reset** | The world, accounts, config, sandbox rules, spawn regions and logs | The install, mods and backups. Back to Project Zomboid's defaults. |
 
-## 2. Fine-tune
+### 2. Fine-tune
 
 The preset ticks these for you; adjust them if you need something in between.
 
@@ -28,11 +57,11 @@ The preset ticks these for you; adjust them if you need something in between.
 | **Back up first** | Makes a backup before deleting. Strongly recommended; on by default. |
 | **Start the server when done** | Starts the fresh server afterwards. |
 
-## 3. Review
+### 3. Review
 
 Lists exactly what will be deleted and how much space it takes, so there are no surprises.
 
-## 4. Confirm
+### 4. Confirm
 
 Type the server ID and click **RESET SERVER**. If the server is running, ezpz offers to stop it first, saving the world. If the backup fails, the reset is cancelled.
 

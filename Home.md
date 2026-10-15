@@ -23,7 +23,7 @@ This wiki explains what each part of ezpz does and what its settings mean. The [
 | [World & Weather](World-and-Weather) | Weather control, world events, the emergency radio frequency |
 | [Discord](Discord) | Chat bridge, notifications, Discord commands and whitelist requests |
 | [Backups](Backups) | Who makes backups, how often, and restoring them |
-| [Reset](Reset) | Wipe the world, accounts or everything, safely |
+| [Reset](Reset) | Wipe the world, accounts or everything, safely, now or on a schedule |
 
 ## Topics
 
