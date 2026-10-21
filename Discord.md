@@ -63,9 +63,10 @@ To get one: in Discord, open the channel's **Edit Channel → Integrations → W
 | **Players joining and leaving** | Each join and leave, with the player count. |
 | **Memory problems** | When the server keeps waiting for memory. |
 | **New tickets** | When a player files a help ticket in game. |
-| **Scheduled wipes** | 3 days, 1 day and 1 hour before a [scheduled wipe](Reset-and-Wipes#scheduled-wipes), when it starts, when the fresh world is up, and if it's cancelled. |
+| **Scheduled wipes** | 3 days, 1 day and 1 hour before a [scheduled wipe](Reset-and-Wipes#scheduled-wipes), when it starts, when the fresh world is up, and if it's cancelled, missed or skipped. |
 | **Player deaths** | When a character dies, with how long they survived. |
 | **Survival milestones** | When a character reaches 7, 14, 30, 60, 100, 180 or 365 days. |
+| **Seasons (beta)** | Weekly standings, THE END IS NEAR and the finale's stages, the extraction point, and the final podium. See [Seasons](Seasons#discord). |
 | **Live status message** | One message that edits itself; see below. |
 | **Daily summary** | Once a day; see below. |
 
@@ -73,7 +74,7 @@ Deaths and milestones come from the server's PerkLog, so the **PerkLogs** server
 
 ### Live status message
 
-A single message that ezpz keeps editing: online or offline, who's playing, uptime and the next restart. Players appear within seconds; uptime moves in 10-minute steps. When ezpz closes, the message changes to "Status unknown".
+A single message that ezpz keeps editing: online or offline, the world's in-game day and date, who's playing, uptime, the next restart and the next wipe. Players appear within seconds; uptime moves in 10-minute steps. When ezpz closes, the message changes to "Status unknown".
 
 With the live status message on, **Server is online**, **Server stopped** and **Players joining and leaving** stop posting separately, because the status message shows them.
 
@@ -102,7 +103,8 @@ ezpz connects to Discord with the same bot as the chat bridge and adds slash com
 
 | Command | Who | What it does |
 |---|---|---|
-| `/status` | Everyone | Online or offline, players, uptime, next restart. |
+| `/status` | Everyone | Online or offline, the world's day, players, uptime, next restart. |
+| `/ladder` | Everyone | The [season](Seasons)'s top 10, and your rank if you're further down. |
 | `/whitelist <username>` | Everyone | Asks for an account; see below. |
 | `/start` | Admins | Starts the server. |
 | `/restart [minutes]` | Admins | Restarts with an in-game warning, 5 minutes by default. `0` restarts now. |

@@ -19,8 +19,9 @@ ezpz compresses its backups; the game's are stored uncompressed, so they take ab
 | **Back up when the server starts** | Backs up just before each start. |
 | **Also every N hours while it runs** | Timed backups, 0 = off. The world is saved first. |
 | **Keep this many automatic backups** | Older automatic backups are deleted beyond this number. |
+| **Keep this many backups from scheduled wipes** | Each [scheduled wipe](Reset-and-Wipes#scheduled-wipes) backs up the whole world first. Older pre-wipe backups are deleted beyond this number (default 6). |
 
-Manual, pre-reset and pre-restore backups are never deleted automatically. ezpz backups go to the **Backups folder** set on [Setup](Setup).
+Manual, manual-reset (pre-reset) and pre-restore backups are never deleted automatically. ezpz backups go to the **Backups folder** set on [Setup](Setup).
 
 ## Project Zomboid's backups
 
@@ -39,7 +40,7 @@ One list holds both kinds, newest first:
 
 | Column | Shows |
 |---|---|
-| **When / Made by / Kind** | Date, ezpz or PZ, and why: start, scheduled, manual, pre-reset, pre-restore, version. |
+| **When / Made by / Kind** | Date, ezpz or PZ, and why: start, scheduled, manual, pre-reset, pre-wipe, pre-restore, version. |
 | **Contains** | World, accounts, config, or a subset. |
 | **World version / Size / File** | Details of the backup. |
 

@@ -1,5 +1,9 @@
 The Mods page adds Steam Workshop mods to the server, chooses which load and in what order, and watches for mod updates while the server runs.
 
+## EZPZ Server Tools
+
+The card at the top of the page is for ezpz's own companion mod. It shows whether it's installed and reporting, what it unlocks, and adds it in one click. See [EZPZ Server Tools](EZPZ-Server-Tools#adding-it).
+
 ## Workshop items and mod IDs
 
 A Workshop **item** is what you subscribe to on Steam; it has a number, like `3794207681`. One item can contain several **mods**, each with its own **mod ID**, like `FittedSheets`. The server needs both:

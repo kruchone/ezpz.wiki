@@ -19,15 +19,23 @@ Click **Save schedule**. The line below shows when the next wipe is, and when th
 ### What happens
 
 1. **Warnings.** Players in game are warned 24 hours, 1 hour, 15, 5 and 1 minute before. With the **Scheduled wipes** notification on, [Discord](Discord) is told 3 days, 1 day and 1 hour before.
-2. **At the scheduled time,** ezpz tells players, stops the server (saving the world) and makes a backup.
+2. **At the scheduled time,** ezpz tells players, stops the server (saving the world) and makes a backup. If a [season](Seasons) is running, it ends here, before anything is deleted.
 3. **If the backup fails,** the wipe is cancelled, nothing is deleted, the server is started again if it was running, and the failure is logged and posted to Discord. That date is skipped; the schedule carries on from the next one.
 4. **ezpz deletes what the preset says,** then starts the server if you chose that. Discord gets a "fresh world is up" message once it's running.
 
 The next wipe also shows in Discord's `/status` and live status message.
 
-A wipe only runs while ezpz is open. If ezpz was closed at the scheduled time, that wipe is skipped rather than run as a surprise later; the schedule carries on from the next date.
+With [EZPZ Server Tools](EZPZ-Server-Tools), players also see a countdown to the wipe above their hotbar from a week before.
 
-To undo a wipe, restore its pre-reset backup from [Backups](Backups).
+Scheduled wipes make **pre-wipe** backups. The newest 6 are kept (**Keep this many backups from scheduled wipes** on [Backups](Backups)). To undo a wipe, restore its pre-wipe backup.
+
+### A missed wipe
+
+A wipe only runs while ezpz is open. If ezpz was closed at the scheduled time (or busy for more than a couple of minutes), the wipe is **missed**, and nothing happens until an admin decides:
+- [Home](Home-Page) lists it under **Needs attention** with **Wipe now** and **Skip it**, and the **Next wipe** tile says "missed";
+- Discord is told once, with the **Scheduled wipes** notification on.
+
+**Wipe now** runs the wipe as usual, backup first. **Skip it** deletes nothing and moves on to the next date. Until then, a running season keeps going. Saving the schedule also clears a missed wipe.
 
 ## Reset now
 
@@ -64,5 +72,7 @@ Lists exactly what will be deleted and how much space it takes, so there are no 
 ### 4. Confirm
 
 Type the server ID and click **RESET SERVER**. If the server is running, ezpz offers to stop it first, saving the world. If the backup fails, the reset is cancelled.
+
+If a [season](Seasons) is running and the reset deletes the world, ezpz asks **End Season N here?** first: Yes ends the season and starts the next with the fresh world; No leaves it running.
 
 To undo a reset, restore the pre-reset backup from [Backups](Backups).

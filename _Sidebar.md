@@ -25,6 +25,9 @@
 - [Reset & wipes](Reset-and-Wipes)
 - [Setup](Setup)
 
+**Extra**
+- [Seasons (Beta)](Seasons)
+
 **Topics**
 - [Several Servers](Several-Servers)
 - [EZPZ Server Tools](EZPZ-Server-Tools)

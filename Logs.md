@@ -1,4 +1,4 @@
-Logs gathers the server's own log files into one timeline, newest first, to answer "who said or did what, and when". It includes older runs; the game archives each run's logs when it starts.
+Logs gathers the server's own log files into one timeline, newest first, to answer "who said or did what, and when". It includes older runs from the last 30 days; the game archives each run's logs when it starts and keeps them forever, so older logs stay in the logs folder (**Open logs folder**) but aren't loaded, to keep ezpz light on a long-running server.
 
 ## What's included
 

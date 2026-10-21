@@ -50,4 +50,4 @@ Click **Save** after changing anything here. If you already have SteamCMD or a s
 | **Show my public IP** | Looks up the address players outside your network use to join. |
 | **Open data folder** | Opens the data folder in Explorer. |
 
-Players outside your home network also need two UDP ports forwarded on your router. See [Networking & Firewall](Networking-and-Firewall).
+Players outside your home network also need two UDP ports forwarded on your router. See [Networking & Firewall](Networking-and-Firewall). ezpz can't test your router from inside your network, so tick **I've forwarded these ports on my router** to turn that step green; a friend joining from outside is the real test. The wizard's step 6 has the same box.

@@ -24,8 +24,10 @@ The server is started with `-cachedir=<data folder>`, so it writes here instead 
 | `server-console.txt` | The server's console output for the current run |
 | `backups\` | Project Zomboid's own backups |
 | `mods\` | Local mods ([Mods](Mods#local-mods)) |
-| `Lua\ezpz_players.json` | Written by [EZPZ Server Tools](EZPZ-Server-Tools) |
-| `ezpz\gc.log` | Java memory log, for the memory health on [Performance](Performance) |
+| `Lua\ezpz_players.json` | Online players' condition, written by [EZPZ Server Tools](EZPZ-Server-Tools) |
+| `Lua\ezpz_events.json` | Deaths, appended by EZPZ Server Tools (for PvP on the [season](Seasons) ladder). Trimmed past 512 KB. |
+| `Lua\ezpz_season.txt` | Written by ezpz for EZPZ Server Tools: countdowns, the ladder, reward notices |
+| `ezpz\gc.log` | Java memory log, for the memory health on [Performance](Performance). Java keeps the last few runs as `gc.log.0`–`gc.log.4`. |
 
 ## ezpz's own files
 
@@ -35,6 +37,8 @@ All in `%APPDATA%\ezpz\`:
 |---|---|
 | `servers\<id>.ini` | Each server's ezpz settings. The admin password and Discord webhook are encrypted with Windows (DPAPI), readable only by your Windows account. |
 | `servers\<id>.discord.json` | Open whitelist requests, the live status message, the day's numbers for the summary, announced milestones |
+| `servers\<id>.seasons.json` | [Seasons](Seasons): the current season, the Hall of Fame, rewards and the audit log |
+| `servers\<id>.memory.json` | The memory history behind the chart on [Performance](Performance) (90 days at most) |
 | `ezpz.ini` | Which server is active |
 | `logs\ezpz-<date>.log` | ezpz's own log, one per day, kept 14 days. See [Troubleshooting](Troubleshooting). |
 

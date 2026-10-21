@@ -2,7 +2,7 @@ Home opens first and fits on one screen. It answers two questions: is the server
 
 ## Status and quick actions
 
-The top shows whether the server is **Stopped**, **Starting**, **Running** or **Stopping**, with its public name, uptime, and the address to join on your network.
+The top shows whether the server is **Stopped**, **Starting**, **Running** or **Stopping**, with its public name, the world's in-game day and date, uptime, and the address to join on your network. The day comes from the world save, so it's as of the server's last save; day 1 is the world's start date.
 
 | Control | What it does |
 |---|---|
@@ -25,6 +25,8 @@ A list of anything that wants a decision or a look, each with a button to deal w
 | Memory trouble, or another problem found by [Performance](Performance) | **Performance** |
 | ezpz's Discord bot has been disconnected for over a minute | **Discord** |
 | A scheduled wipe is due within 24 hours ([Reset & wipes](Reset-and-Wipes#scheduled-wipes)) | **Reset & wipes** |
+| A scheduled wipe was missed because ezpz was closed ([Reset & wipes](Reset-and-Wipes#a-missed-wipe)) | **Wipe now** or **Skip it** |
+| THE END IS NEAR: a [season](Seasons) is about to end | **Seasons** |
 
 ## Players right now
 
@@ -50,6 +52,6 @@ Eight tiles. Click one to open the page it summarises.
 | **Zombies loaded** | Zombies in the loaded part of the map | [Performance](Performance) |
 | **Memory** | The memory verdict in a word | [Performance](Performance) |
 | **Next restart** | Time to the next scheduled restart | [Console](Console) |
-| **Next wipe** | The date of the next scheduled wipe (amber within 24 hours) | [Reset & wipes](Reset-and-Wipes) |
+| **Next wipe** | The date of the next scheduled wipe (amber within 24 hours, red during THE END IS NEAR, "missed" if one was missed) | [Reset & wipes](Reset-and-Wipes) |
 | **Last backup** | When the last ezpz backup was made | [Backups](Backups) |
 | **EBS radio** | The world's emergency broadcast frequency | [Events & weather](Events-and-Weather) |

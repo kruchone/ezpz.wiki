@@ -27,11 +27,12 @@ The menu groups pages by job.
 | | [Backups](Backups) | Who makes backups, how often, and restoring them |
 | | [Reset & wipes](Reset-and-Wipes) | Wipe the world, accounts or everything, safely, now or on a schedule |
 | | [Setup](Setup) | Folders, install and update the server, first start, firewall |
+| **Extra** | [Seasons (Beta)](Seasons) | A ladder between scheduled wipes, THE END IS NEAR, and rewards |
 
 ## Topics
 
 - **[Several Servers](Several-Servers)**: keeping more than one server in ezpz.
-- **[EZPZ Server Tools](EZPZ-Server-Tools)**: the companion mod that shows each player's health and moodles.
+- **[EZPZ Server Tools](EZPZ-Server-Tools)**: the companion mod: each player's health and moodles in ezpz, and countdowns and seasons in game.
 - **[Networking & Firewall](Networking-and-Firewall)**: ports, routers, and letting friends in.
 - **[Files & Folders](Files-and-Folders)**: where everything is stored.
 - **[Troubleshooting](Troubleshooting)**: what to check when something goes wrong, and how to report a bug.
